@@ -26,13 +26,13 @@ OOP refers to a pattern of development that is followed by many languages, espec
 
 >> This also relates to Data Hiding. Encapsulation is when you hide your modules' internal data and all other implementation details/mechanism from other modules. It also restricts access to certain properties or components. However, Encapsulation is not Data Hiding. Rather, Data Hiding is a result of proper Encapsulation.
 
-> 3 - Inheritance
+> 3 - **Inheritance**
 
 >> This is the ability of creating a new class from an existing one. Such code reuse is one of the great advantages of object-oriented programming. This feature optimizes the production time and the application code lines.
 
 >> To understand this feature, let's imagine a family: a child, for example, inherits characteristics from their parents. Parents, in turn, have inherited something from the grandparents, which was also inherited by the child, and so on. In object-oriented programming the question is exactly that. Objects down the hierarchy will inherit characteristics of all the objects above it, their "ancestors". Inheritance of characteristics from a parent object is considered direct object inheritance, while those from other objects are considered indirect inheritance. For example, in a family a child inherits their parent directly and indirectly from their grandfather and great-grandfather.
 
-> 4 - Polymorphism
+> 4 - **Polymorphism**
 
 >> In a nutshell this means that a subclass can define its own unique behavior and still share the same functionalities or behavior of its parent/base class.
 
