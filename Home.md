@@ -1,6 +1,6 @@
 ## Welcome to the Software Engineer wiki!
 
-This is a reference library of useful language resources, algorithm and data structure concepts, best practices, and solutions.
+This is a reference library of useful language resources, algorithm and data structure concepts, design patterns, best practices, and solutions.
 
 ==
 *"Elegance is not a dispensable luxury but a quality that decides between success and failure."*
