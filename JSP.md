@@ -20,13 +20,15 @@ JSPs use several delimiters for scripting functions. The most basic is <% ... %>
 
 Java code is not required to be complete or self-contained within a single scriptlet block. It can straddle markup content, provided that the page as a whole is syntactically correct. For example, any Java if/for/while blocks opened in one scriptlet must be correctly closed in a later scriptlet for the page to successfully compile.
 
-### Expressions:
+### Scripting Elements:
 
 A JSP expression element contains a scripting language expression that is evaluated, converted to a String, and inserted where the expression appears in the JSP file.
 
 Because the value of an expression is converted to a String, you can use an expression within a line of text, whether or not it is tagged with HTML, in a JSP file.
 
 The expression element can contain any expression that is valid according to the Java Language Specification but you cannot use a semicolon to end an expression.
+
+<%= expression %> <% scriptlets%> <%! declarations %> <%@ directive %> <%-- comment --%>
 
 ### JSP References:
 
