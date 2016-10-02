@@ -56,7 +56,7 @@ void _jspService(HttpServletRequest request,
 ```java
 public void jspDestroy()
 {
-   // Your cleanup code goes here.
+   // Cleanup code...
 }
 ```
 
