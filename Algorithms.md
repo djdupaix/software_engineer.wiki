@@ -4,6 +4,8 @@ The term describes a self-contained step-by-step set of operations to be perform
 
 Algorithmic thinking is a way of getting to a solution through the clear definition of the steps needed. Rather than coming up with a single answer to a problem, algorithms are instructions or rules that if followed precisely (whether by a person or a computer) leads to answers to both the original and similar problems. The power of algorithmic thinking is that it allows solutions to be automated.
 
+[Big O notation](https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/) is used to describe the performance or complexity of an algorithm. Big O specifically describes the worst-case scenario, and can be used to describe the execution time required or the space used (e.g. in memory or on disk) by an algorithm.
+
 ### Peak finding
 
 ### Models of computation
