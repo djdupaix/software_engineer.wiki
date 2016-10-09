@@ -32,19 +32,19 @@ The least-squares fit was designed to minimize the sum of squares of relative er
 ### Document distance
 
 ===
-### Algorithm Topics:
+### Algorithms Subtopics:
 
-### [Sorting and Trees](https://github.com/djdupaix/software_engineer/wiki/Sorting-and-Trees)
+### [Sorting and Trees](https://github.com/djdupaix/software_engineer/wiki/Algorithms-Subtopics:-Sorting-and-Trees)
 
-### [Hashing](https://github.com/djdupaix/software_engineer/wiki/Hashing)
+### [Hashing](https://github.com/djdupaix/software_engineer/wiki/Algorithms-Subtopics:-Hashing)
 
-### [Numerics](https://github.com/djdupaix/software_engineer/wiki/Numerics)
+### [Numerics](https://github.com/djdupaix/software_engineer/wiki/Algorithms-Subtopics:-Numerics)
 
-### [Graphs](https://github.com/djdupaix/software_engineer/wiki/Graphs)
+### [Graphs](https://github.com/djdupaix/software_engineer/wiki/Algorithms-Subtopics:-Graphs)
 
-### [Shortest Paths](https://github.com/djdupaix/software_engineer/wiki/Shortest-Paths)
+### [Shortest Paths](https://github.com/djdupaix/software_engineer/wiki/Algorithms-Subtopics:-Shortest-Paths)
 
-### [Dynamic Programming](https://github.com/djdupaix/software_engineer/wiki/Dynamic-Programming)
+### [Dynamic Programming](https://github.com/djdupaix/software_engineer/wiki/Algorithms-Subtopics:-Dynamic-Programming)
 
 ===
 ### Algorithm References
