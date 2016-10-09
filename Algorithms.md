@@ -1,6 +1,8 @@
-## Algorithms
+## The Art of Al-Khwārizmī and Algorithmic Thinking
 
-Algorithmic thinking
+The term describes a self-contained step-by-step set of operations to be performed and comes from a Persian mathematician and scholar in the House of Wisdom in Baghdad. In the 12th century, Latin translations of his work on the Indian numerals introduced the decimal positional number system to the Western world. Al-Khwārizmī's *"The Compendious Book on Calculation by Completion and Balancing"* presented the first systematic solution of linear and quadratic equations in Arabic.
+
+Algorithmic thinking is a way of getting to a solution through the clear definition of the steps needed. Rather than coming up with a single answer to a problem, algorithms are instructions or rules that if followed precisely (whether by a person or a computer) leads to answers to both the original and similar problems. The power of algorithmic thinking is that it allows solutions to be automated.
 
 ### Peak finding
 
@@ -27,7 +29,7 @@ The least-squares fit was designed to minimize the sum of squares of relative er
 
 (Earlier version of this program worked with more than the high-order term; they also found coefficients for lower-order terms. But the interpolation routines tended to be poor at distinguishing n and n lg n. Also, it was judged to be more interesting to work with relative error than with absolute error. Finally, it seemed that looking at only the high-order term, and studying only the relative error, seemed simplest.)
 
-Document distance
+### Document distance
 
 ===
 ### Algorithm Topics:
@@ -48,3 +50,9 @@ Document distance
 ### Algorithm References
 
 [MIT - Introduction to Algorithms](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/readings/)
+
+[Wikipedia - Algorithm](https://en.wikipedia.org/wiki/Algorithm)
+
+[Wikipedia - Muhammad ibn Musa al-Khwarizmi](https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi)
+
+[Teaching London Computing - Algorithmic Thinking](https://teachinglondoncomputing.org/resources/developing-computational-thinking/algorithmic-thinking/)
