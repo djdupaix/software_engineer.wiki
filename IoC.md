@@ -86,7 +86,11 @@ ConstantParameter dataSourceParam = new ConstantParameter(dataSource);
 String key = "DataManager";
 Parameter[] params = {dataSourceParam};
 
-/* * Now each request for a DataManager will instantiate * a JDBCDataManager object with our defined * dataSource object */
+/*
+ * Now each request for a DataManager will instantiate
+ * a JDBCDataManager object with our defined
+ * dataSource object
+ */
 pico.registerComponentImplementation (key, JDBCDataManager.class,params);
 ```
 
