@@ -10,11 +10,11 @@ OOP refers to a pattern of development that is followed by many languages, espec
 
 >> Abstraction is one of the most important points within any object-oriented language. As we are dealing with a representation of a real object (which names the paradigm), we have to imagine what that object will perform within our system. There are three points that should be taken into consideration in this abstraction.
 
->>> 1 - Give an identity to the created object. This identity must be unique within the system so there is no conflict. In most languages, there is the concept of packages (or namespaces). In these languages, the identity of the object cannot be repeated within the package, not necessarily the entire system.
+>> 1. Give an identity to the created object. This identity must be unique within the system so there is no conflict. In most languages, there is the concept of packages (or namespaces). In these languages, the identity of the object cannot be repeated within the package, not necessarily the entire system.
 
->>> 2 - Define the characteristics of the object. As in the real world, every object has elements that define it. Within the object-oriented programming, these characteristic properties are named. For example, the properties of an object "Dog" could be "Size", "Race" and "Age".
+>> 2. Define the characteristics of the object. As in the real world, every object has elements that define it. Within the object-oriented programming, these characteristic properties are named. For example, the properties of an object "Dog" could be "Size", "Race" and "Age".
 
->>> 3 - Define the actions that the object will perform. These actions, or events, are called methods. These methods can vary widely, ranging from "TurnOn()" in a lamp object to "Bark()" in a dog object.
+>> 3. Define the actions that the object will perform. These actions, or events, are called methods. These methods can vary widely, ranging from "TurnOn()" in a lamp object to "Bark()" in a dog object.
 
 > 2 - **Encapsulation**
 
