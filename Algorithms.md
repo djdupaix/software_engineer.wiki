@@ -29,7 +29,7 @@ The least-squares fit was designed to minimize the sum of squares of relative er
 
 Document distance
 
-### [Sorting and Trees]
+### [Sorting and Trees](https://github.com/djdupaix/software_engineer/wiki/Sorting-and-Trees)
 
 Insertion sort and merge sort
 
@@ -41,7 +41,7 @@ AVL trees and AVL sort
 
 Counting sort, radix sort, lower bounds for sorting and searching
 
-### [Hashing]
+### [Hashing](https://github.com/djdupaix/software_engineer/wiki/Hashing)
 
 Hashing with chaining
 
@@ -49,27 +49,15 @@ Table doubling and Karp-Rabin
 
 Open addressing and cryptographic hashing
 
-### [Numerics]
+### [Numerics](https://github.com/djdupaix/software_engineer/wiki/Numerics)
 
 Integer arithmetic and Karatsuba multiplication
 
 Square roots and Newton's method
 
-### [Graphs]
+### [Graphs](https://github.com/djdupaix/software_engineer/wiki/Graphs)
 
-Breadth-first search (BFS)
-
-Depth-first search (DFS) and topological sorting
-
-### [Shortest Paths]
-
-Single-source shortest paths problem
-
-Dijkstra
-
-Bellman-Ford
-
-Speeding up Dijkstra
+### [Shortest Paths](https://github.com/djdupaix/software_engineer/wiki/Shortest-Paths)
 
 ### [Dynamic Programming](https://github.com/djdupaix/software_engineer/wiki/Dynamic-Programming)
 
