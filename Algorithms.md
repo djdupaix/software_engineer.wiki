@@ -38,10 +38,6 @@ Document distance
 
 ### [Numerics](https://github.com/djdupaix/software_engineer/wiki/Numerics)
 
-Integer arithmetic and Karatsuba multiplication
-
-Square roots and Newton's method
-
 ### [Graphs](https://github.com/djdupaix/software_engineer/wiki/Graphs)
 
 ### [Shortest Paths](https://github.com/djdupaix/software_engineer/wiki/Shortest-Paths)
