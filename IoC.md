@@ -154,7 +154,7 @@ public class JDBCDataManager {
 
 > 3rd - **Interface Injection**
 
->> This model is used to define and use interfaces for the dependency injection. The components must implement specific interfaces provided by their containers in order to be configured. The framework then registers the injectors that will inject the dependent components.
+>> This model is used to define and use interfaces for dependency injection. The components must implement specific interfaces provided by their containers in order to be configured. The framework then registers the injectors that will inject the dependent components.
 
 >> Example from Oracle:
 
