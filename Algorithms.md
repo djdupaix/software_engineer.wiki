@@ -29,25 +29,12 @@ The least-squares fit was designed to minimize the sum of squares of relative er
 
 Document distance
 
+===
+### Algorithm Topics:
+
 ### [Sorting and Trees](https://github.com/djdupaix/software_engineer/wiki/Sorting-and-Trees)
 
-Insertion sort and merge sort
-
-Heaps and heap sort
-
-Binary search trees and BST sort
-
-AVL trees and AVL sort
-
-Counting sort, radix sort, lower bounds for sorting and searching
-
 ### [Hashing](https://github.com/djdupaix/software_engineer/wiki/Hashing)
-
-Hashing with chaining
-
-Table doubling and Karp-Rabin
-
-Open addressing and cryptographic hashing
 
 ### [Numerics](https://github.com/djdupaix/software_engineer/wiki/Numerics)
 
