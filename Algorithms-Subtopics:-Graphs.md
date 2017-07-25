@@ -4,7 +4,7 @@ This draws from the Introduction to Algorithms text, Chapter 22, which explains 
 
 Searching a graph means systematically following the edges of the graph so as to visit the vertices of the graph. A graph-searching algorithm can discover much about the structure of a graph. Many algorithms begin by searching their input graph to obtain this structural information. Several other graph algorithms elaborate on basic graph searching. Techniques for searching a graph lie at the heart of the field of graph algorithms.
 
-One can choose between two standard ways to represent a graph *G* = (*V*, *E*): as a collection of adjacency lists or as an adjacency matrix. Because the adjacency-list representation provides a compact way to represent **sparse** graphs—those for which |*E*| is much less than |*V*|<sup>2</sup>—it is usually the method of choice. One may prefer an adjacency-matrix representation, however, when the graph is dense—|*E*| is close to |*V*|<sup>2</sup>—or when we need to be able to tell quickly if there is an edge connecting two given vertices.
+One can choose between two standard ways to represent a graph *G* = (*V*, *E*): as a collection of adjacency lists or as an adjacency matrix. Because the adjacency-list representation provides a compact way to represent **sparse** graphs—those for which |*E*| is much less than |*V*|<sup>2</sup>—it is usually the method of choice. One may prefer an adjacency-matrix representation, however, when the graph is **dense**—|*E*| is close to |*V*|<sup>2</sup>—or when we need to be able to tell quickly if there is an edge connecting two given vertices.
 
 ### Breadth-first search (BFS)
 
