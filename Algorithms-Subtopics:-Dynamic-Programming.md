@@ -15,7 +15,7 @@ When developing a dynamic-programming algorithm, one follows a sequence of four 
 
 This uses uses dynamic programming to determine where to cut hypothetical rods. The operation to cut has no cost and the primary factors are the appropriate length and the associated price at which the maximum revenue can be obtained. In other words, given a rod of length *n* inches and a table of prices *p<sub>i</sub>* for *i* = 1, 2,..., *n*, determine the maximum revenue *r<sub>n</sub>* obtainable by cutting up the rod and selling the pieces. Note that if the price *p<sub>n</sub>* for a rod of length *n* is large enough, an optimal solution may require no cutting at all.
 
-**Recursive top-down implementation**
+**Recursive Top-down Implementation Problem**
 
 The following procedure implements a straightforward, top-down, recursive equation:
 
@@ -28,9 +28,39 @@ The following procedure implements a straightforward, top-down, recursive equati
     5     q = max(q, p[i] + CUT-ROD(p, n - i))
     6 return q
 ```
-Procedure CUT-ROD takes as input an array *p*[1,...,*n*] of prices and an integer *n*, and it returns the maximum revenue possible for a rod of length *n*. If *n* = 0, no revenue is possible, and so CUT-ROD returns 0 in line 2. Line 3 initializes the maximum revenue *q* to -∞, so that the **for** loop in lines 4–5 correctly computes *q* = max<sub>1≤*i*≤*n*</sub>(*p<sub>i</sub>* + CUT-ROD(*p*, *n* - *i*)); line 6 then returns this value. A simple induction on *n* proves that this answer is equal to the desired answer *r<sub>n</sub>*
+Procedure CUT-ROD takes as input an array *p*[1,...,*n*] of prices and an integer *n*, and it returns the maximum revenue possible for a rod of length *n*. If *n* = 0, no revenue is possible, and so CUT-ROD returns 0 in line 2. Line 3 initializes the maximum revenue *q* to -∞, so that the **for** loop in lines 4–5 correctly computes *q* = max<sub>1≤*i*≤*n*</sub>(*p<sub>i</sub>* + CUT-ROD(*p*, *n* - *i*)); line 6 then returns this value. A simple induction on *n* proves that this answer is equal to the desired answer *r<sub>n</sub>*.
+
+Unfortunately this code is inefficient and cannot scale since CUT-ROD calls itself recursively over and over again with the same parameter values. In other words, it solves the same subproblems repeatedly.
+
+**Using Dynamic Programming for Optimal Rod Cutting**
+
+Now consider how to convert CUT-ROD into an efficient algorithm, using dynamic programming.
+
+Having observed that a naive recursive solution is inefficient because it solves the same subproblems repeatedly, one arranges for each subproblem to be solved only once, saving its solution. If one needs to refer to this subproblem’s solution again later, one can just look it up, rather than recompute it. Dynamic programming thus uses additional memory
+to save computation time; it serves an example of a time-memory trade-off. The savings may be dramatic: an exponential-time solution may be transformed into a polynomial-time solution. A dynamic-programming approach runs in polynomial
+time when the number of distinct subproblems involved is polynomial in the input size and one can solve each such subproblem in polynomial time.
+
+There are usually two equivalent ways to implement a dynamic-programming approach. Consider both of them with the rod-cutting example.
+
+The first approach is top-down with memoization. In this approach, one writes the procedure recursively in a natural manner, but modified to save the result of each subproblem (usually in an array or hash table). The procedure now first checks to see whether it has previously solved this subproblem. If so, it returns the saved value, saving further computation at this level; if not, the procedure computes the value in the usual manner. One says that the recursive procedure has been memoized; it “remembers” what results it has computed previously.
+
+The second approach is the bottom-up method. This approach typically depends on some natural notion of the “size” of a subproblem, such that solving any particular subproblem depends only on solving “smaller” subproblems. One sorts the
+subproblems by size and solve them in size order, smallest first. When solving a particular subproblem, one has already solved all of the smaller subproblems its solution depends upon, and one has saved their solutions. One solves each subproblem only once, and when one first sees it, one has already solved all of its prerequisite subproblems.
+
+These two approaches yield algorithms with the same asymptotic running time, except in unusual circumstances where the top-down approach does not actually recurse to examine all possible subproblems. The bottom-up approach often has
+much better constant factors, since it has less overhead for procedure calls.
 
 ### Memorization, subproblems, guessing and bottom-up
+
+Here is the the pseudocode for the top-down CUT-ROD procedure, with memoization added:
+
+```python
+MEMOIZED-CUT-ROD.p; n/
+1 let rŒ0 : : n" be a new array
+2 for i D 0 to n
+3 rŒi" D $1
+4 return MEMOIZED-CUT-ROD-AUX.p; n; r/
+```
 
 ### Fibonacci and shortest paths
 
