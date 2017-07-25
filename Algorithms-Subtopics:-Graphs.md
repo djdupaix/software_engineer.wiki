@@ -1,6 +1,10 @@
 ## Graphs
 
-Graph problems pervade computer science, and algorithms for working with them are fundamental to the field. Hundreds of interesting computational problems are couched in terms of graphs
+This draws from the Introduction to Algorithms text, Chapter 22, which explains Graphs Algorithms. This chapter discusses how graph problems pervade computer science, and algorithms for working with them are fundamental to the field. Hundreds of interesting computational problems are couched in terms of graphs. Consider how one can represent a graph in a computer and then discusses algorithms based on searching a graph using either breadth-first search or depth-first search. Chapter 22 gives two applications of depth-first search: topologically sorting a directed acyclic graph and decomposing a directed graph into its strongly connected components.
+
+Searching a graph means systematically following the edges of the graph so as to visit the vertices of the graph. A graph-searching algorithm can discover much about the structure of a graph. Many algorithms begin by searching their input graph to obtain this structural information. Several other graph algorithms elaborate on basic graph searching. Techniques for searching a graph lie at the heart of the field of graph algorithms.
+
+One can choose between two standard ways to represent a graph *G* = (*V*, *E*): as a collection of adjacency lists or as an adjacency matrix. Because the adjacency-list representation provides a compact way to represent **sparse** graphs—those for which |*E*| is much less than |*V*|<sup>2</sup>—it is usually the method of choice. One may prefer an adjacency-matrix representation, however, when the graph is dense—|*E*| is close to |*V*|<sup>2</sup>—or when we need to be able to tell quickly if there is an edge connecting two given vertices.
 
 ### Breadth-first search (BFS)
 
@@ -9,7 +13,7 @@ Graph problems pervade computer science, and algorithms for working with them ar
 ===
 ### Graphs References
 
-[]()
+[Introduction to Algorithms](https://web.njit.edu/~wl256/download/cs610/Introduction-to-algorithm-3rdEdition.pdf)
 
 ===
 ### [Link to Algorithms](https://github.com/djdupaix/software_engineer/wiki/Algorithms)
