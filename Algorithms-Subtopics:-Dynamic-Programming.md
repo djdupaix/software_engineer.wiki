@@ -15,6 +15,20 @@ When developing a dynamic-programming algorithm, one follows a sequence of four 
 
 This uses uses dynamic programming to determine where to cut hypothetical rods. The operation to cut has no cost and the primary factors are the appropriate length and the associated price at which the maximum revenue can be obtained. In other words, given a rod of length *n* inches and a table of prices *p<sub>i</sub>* for *i* = 1, 2,..., *n*, determine the maximum revenue *r<sub>n</sub>* obtainable by cutting up the rod and selling the pieces. Note that if the price *p<sub>n</sub>* for a rod of length *n* is large enough, an optimal solution may require no cutting at all.
 
+**Recursive top-down implementation**
+
+The following procedure implements a straightforward, top-down, recursive equation:
+
+`CUT-ROD.p; n/
+1 if n == 0
+2 return 0
+3 q = $1
+4 for i D 1 to n
+5 q = max.q; pŒi" C CUT-ROD.p; n $ i //
+6 return q`
+
+Procedure CUT-ROD takes as input an array *p*[1,...,*n*] of prices and an integer *n*, and it returns the maximum revenue possible for a rod of length *n*. If *n* = 0, no revenue is possible, and so CUT-ROD returns 0 in line 2. Line 3 initializes the maximum revenue *q* to $1, so that the for loop in lines 4–5 correctly computes *q* = max1$i$n.pi C CUT-ROD.p; n $ i //; line 6 then returns this value. A simple induction on *n* proves that this answer is equal to the desired answer *r<sub>n</sub>*
+
 ### Memorization, subproblems, guessing and bottom-up
 
 ### Fibonacci and shortest paths
