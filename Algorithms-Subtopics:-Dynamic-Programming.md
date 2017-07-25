@@ -20,13 +20,13 @@ This uses uses dynamic programming to determine where to cut hypothetical rods. 
 The following procedure implements a straightforward, top-down, recursive equation:
 
 ```python
-    CUT-ROD(p, n)
-    1 if n == 0
-    2     return 0
-    3 q = -∞
-    4 for i = 1 to n
-    5     q = max(q, p[i] + CUT-ROD(p, n - i))
-    6 return q
+CUT-ROD(p, n)
+1 if n == 0
+2     return 0
+3 q = -∞
+4 for i = 1 to n
+5     q = max(q, p[i] + CUT-ROD(p, n - i))
+6 return q
 ```
 Procedure CUT-ROD takes as input an array *p*[1,...,*n*] of prices and an integer *n*, and it returns the maximum revenue possible for a rod of length *n*. If *n* = 0, no revenue is possible, and so CUT-ROD returns 0 in line 2. Line 3 initializes the maximum revenue *q* to -∞, so that the **for** loop in lines 4–5 correctly computes *q* = max<sub>1≤*i*≤*n*</sub>(*p<sub>i</sub>* + CUT-ROD(*p*, *n* - *i*)); line 6 then returns this value. A simple induction on *n* proves that this answer is equal to the desired answer *r<sub>n</sub>*.
 
@@ -56,10 +56,10 @@ Here is the the pseudocode for the top-down CUT-ROD procedure, with memoization 
 
 ```python
 MEMOIZED-CUT-ROD.p; n/
-1 let rŒ0 : : n" be a new array
-2 for i D 0 to n
-3 rŒi" D $1
-4 return MEMOIZED-CUT-ROD-AUX.p; n; r/
+1 let r[0,...,n] be a new array
+2 for i = 0 to n
+3     r[i] = -∞
+4 return MEMOIZED-CUT-ROD-AUX(p, n, r)
 ```
 
 ### Fibonacci and shortest paths
