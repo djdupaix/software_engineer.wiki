@@ -98,7 +98,7 @@ For the bottom-up dynamic-programming approach, BOTTOM-UP-CUT-ROD uses the natur
 
 Line 1 of procedure BOTTOM-UP-CUT-ROD creates a new array r[0..*n*] in which to save the results of the subproblems, and line 2 initializes *r*[0] to 0, since a rod of length 0 earns no revenue. Lines 3–6 solve each subproblem of size *j*, for *j* = 1, 2,..., *n*, in order of increasing size. The approach used to solve a problem of a particular size *j* is the same as that used by CUT-ROD, except that line 6 now directly references array entry *r*[*j* - *i*] instead of making a recursive call to solve the subproblem of size *j* - *i*. Line 7 saves in *r*[*j*] the solution to the subproblem of size *j*. Finally, line 8 returns *r*[*n*], which equals the optimal value *r<sub>n</sub>*.
 
-### Fibonacci and shortest paths
+### Fibonacci
 
 The Fibonacci numbers are defined by the following recurrence:
 
@@ -118,11 +118,12 @@ Fibonacci numbers are related to the golden ratio *Ф* and its conjugate, which 
 
 Give an *O*(*n*)-time dynamic-programming algorithm to compute the *n*th Fibonacci number. Draw the subproblem graph. How many vertices and edges are in the graph?
 
+### Shortest Paths
+
 ===
 ### Dynamic Programming References
 
-[]()
+[Introduction to Algorithms](https://web.njit.edu/~wl256/download/cs610/Introduction-to-algorithm-3rdEdition.pdf)
 
 ===
 ### [Link to Algorithms](https://github.com/djdupaix/software_engineer/wiki/Algorithms)
-### [Introduction to Algorithms](https://web.njit.edu/~wl256/download/cs610/Introduction-to-algorithm-3rdEdition.pdf)
