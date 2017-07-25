@@ -118,8 +118,6 @@ Fibonacci numbers are related to the golden ratio *Ф* and its conjugate, which 
 
 Give an *O*(*n*)-time dynamic-programming algorithm to compute the *n*th Fibonacci number. Draw the subproblem graph. How many vertices and edges are in the graph?
 
-### Shortest Paths
-
 ===
 ### Dynamic Programming References
 
