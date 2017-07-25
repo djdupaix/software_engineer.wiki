@@ -27,3 +27,4 @@ This uses uses dynamic programming to determine where to cut hypothetical rods. 
 
 ===
 ### [Link to Algorithms](https://github.com/djdupaix/software_engineer/wiki/Algorithms)
+### [Introduction to Algorithms](https://web.njit.edu/~wl256/download/cs610/Introduction-to-algorithm-3rdEdition.pdf)
