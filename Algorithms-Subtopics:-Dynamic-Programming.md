@@ -102,15 +102,16 @@ Line 1 of procedure BOTTOM-UP-CUT-ROD creates a new array r[0..*n*] in which to 
 
 The Fibonacci numbers are defined by the following recurrence:
 
-*F*<sub>0</sub> = 0;
-*F*<sub>1</sub> = 1;
-*F<sub>i</sub>* = *F<sub>i*-1</sub> + *F<sub>i*-2</sub> for i ≥ 2;
+*F*<sub>0</sub> = 0;  
+*F*<sub>1</sub> = 1;  
+*F<sub>i</sub>* = *F<sub>i*-1</sub> + *F<sub>i*-2</sub> for i ≥ 2;  
 
-Thus, each Fibonacci number is the sum of the two previous ones, yielding the sequence
+Thus, each Fibonacci number is the sum of the two previous ones, yielding the sequence  
 
-0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55,...
+0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55,...  
 
-Fibonacci numbers are related to the golden ratio *Ф* and to its conjugate *Ф*^, which are the two roots of the equation
+Fibonacci numbers are related to the golden ratio *Ф* and to its conjugate *Ф*^, which are the two roots of the equation  
+
 x<sup>2</sup> = x + 1
 
 **Fibonacci Challenge**
