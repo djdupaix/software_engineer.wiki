@@ -6,6 +6,10 @@ Searching a graph means systematically following the edges of the graph so as to
 
 One can choose between two standard ways to represent a graph *G* = (*V*, *E*): as a collection of adjacency lists or as an adjacency matrix. Because the adjacency-list representation provides a compact way to represent **sparse** graphs—those for which |*E*| is much less than |*V*|<sup>2</sup>—it is usually the method of choice. One may prefer an adjacency-matrix representation, however, when the graph is **dense**—|*E*| is close to |*V*|<sup>2</sup>—or when we need to be able to tell quickly if there is an edge connecting two given vertices.
 
+**Adjacency-list Representation**
+
+Given a graph *G* = (*V*, *E*) consists of an array *Adj* of |*V*| lists, one for each vertex in *V*. For each *u* Ɛ *V*, the adjacency list *Adj*[*u*] contains all the vertices *v* such that there is an edge (*u*, *v*) Ɛ *E*. That is, *Adj*[*u*] consists of all the vertices adjacent to *u* in *G*. (Alternatively, it may contain pointers to these vertices.) Since the adjacency lists represent the edges of a graph, in pseudocode one treats the array *Adj* as an attribute of the graph, just as one treats the edge set *E*. In pseudocode, therefore, one sees notation such as *G*.*Adj*[*u*].
+
 ### Breadth-first search (BFS)
 
 ### Depth-first search (DFS) and topological sorting
