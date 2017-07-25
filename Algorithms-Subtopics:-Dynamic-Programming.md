@@ -55,12 +55,25 @@ much better constant factors, since it has less overhead for procedure calls.
 Here is the the pseudocode for the top-down CUT-ROD procedure, with memoization added:
 
 ```python
-MEMOIZED-CUT-ROD.p; n/
+MEMOIZED-CUT-ROD(p, n)
 1 let r[0,...,n] be a new array
 2 for i = 0 to n
 3     r[i] = -∞
 4 return MEMOIZED-CUT-ROD-AUX(p, n, r)
+
+MEMOIZED-CUT-ROD-AUX(p, n, r)
+1 if r[n] ≥ 0
+2     return r[n]
+3 if n == 0
+4     q = 0
+5 else q = -∞
+6     for i = 1 to n
+7         q = max(q, p[i] + MEMOIZED-CUT-ROD-AUX(p, n - i, r))
+8 r[n] = q
+9 return q
 ```
+
+
 
 ### Fibonacci and shortest paths
 
