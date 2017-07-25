@@ -1,5 +1,9 @@
 ## The Art of Dynamic Programming
 
+### Rod-Cutting
+
+
+
 ### Memorization, subproblems, guessing and bottom-up
 
 ### Fibonacci and shortest paths
