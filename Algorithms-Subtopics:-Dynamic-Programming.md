@@ -19,11 +19,11 @@ This uses uses dynamic programming to determine where to cut hypothetical rods. 
 
 The following procedure implements a straightforward, top-down, recursive equation:
 
-    CUT-ROD.p; n/
-    1 if n == 0
-    2 return 0
+    CUT-ROD(p, n)
+    1 **if** n == 0
+    2     **return** 0
     3 q = $1
-    4 for i D 1 to n
+    4 **for** i D 1 to n
     5 q = max.q; pŒi" C CUT-ROD.p; n $ i //
     6 return q
 
