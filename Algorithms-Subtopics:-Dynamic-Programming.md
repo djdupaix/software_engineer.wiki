@@ -20,12 +20,12 @@ This uses uses dynamic programming to determine where to cut hypothetical rods. 
 The following procedure implements a straightforward, top-down, recursive equation:
 
 `CUT-ROD.p; n/
-1 if n == 0
-2 return 0
-3 q = $1
-4 for i D 1 to n
-5 q = max.q; pŒi" C CUT-ROD.p; n $ i //
-6 return q`
+    1 if n == 0
+    2 return 0
+    3 q = $1
+    4 for i D 1 to n
+    5 q = max.q; pŒi" C CUT-ROD.p; n $ i //
+    6 return q`
 
 Procedure CUT-ROD takes as input an array *p*[1,...,*n*] of prices and an integer *n*, and it returns the maximum revenue possible for a rod of length *n*. If *n* = 0, no revenue is possible, and so CUT-ROD returns 0 in line 2. Line 3 initializes the maximum revenue *q* to $1, so that the for loop in lines 4–5 correctly computes *q* = max1$i$n.pi C CUT-ROD.p; n $ i //; line 6 then returns this value. A simple induction on *n* proves that this answer is equal to the desired answer *r<sub>n</sub>*
 
