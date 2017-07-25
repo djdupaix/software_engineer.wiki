@@ -28,7 +28,7 @@ The following procedure implements a straightforward, top-down, recursive equati
     5     q = max(q, p[i] + CUT-ROD(p, n - i))
     6 return q
 ```
-Procedure CUT-ROD takes as input an array *p*[1,...,*n*] of prices and an integer *n*, and it returns the maximum revenue possible for a rod of length *n*. If *n* = 0, no revenue is possible, and so CUT-ROD returns 0 in line 2. Line 3 initializes the maximum revenue *q* to -∞, so that the **for** loop in lines 4–5 correctly computes *q* = max*<sub>1≤i≤n</sub>*(*p<sub>i</sub>* + CUT-ROD(*p*, *n* - *i*)); line 6 then returns this value. A simple induction on *n* proves that this answer is equal to the desired answer *r<sub>n</sub>*
+Procedure CUT-ROD takes as input an array *p*[1,...,*n*] of prices and an integer *n*, and it returns the maximum revenue possible for a rod of length *n*. If *n* = 0, no revenue is possible, and so CUT-ROD returns 0 in line 2. Line 3 initializes the maximum revenue *q* to -∞, so that the **for** loop in lines 4–5 correctly computes *q* = max<sub>1≤*i*≤*n*</sub>(*p<sub>i</sub>* + CUT-ROD(*p*, *n* - *i*)); line 6 then returns this value. A simple induction on *n* proves that this answer is equal to the desired answer *r<sub>n</sub>*
 
 ### Memorization, subproblems, guessing and bottom-up
 
