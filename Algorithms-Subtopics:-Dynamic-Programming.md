@@ -50,7 +50,7 @@ subproblems by size and solve them in size order, smallest first. When solving a
 These two approaches yield algorithms with the same asymptotic running time, except in unusual circumstances where the top-down approach does not actually recurse to examine all possible subproblems. The bottom-up approach often has
 much better constant factors, since it has less overhead for procedure calls.
 
-### Memorization, subproblems, guessing and bottom-up
+### Memoization
 
 Here is the the pseudocode for the top-down CUT-ROD procedure, with memoization added:
 
@@ -73,7 +73,26 @@ MEMOIZED-CUT-ROD-AUX(p, n, r)
 9 return q
 ```
 
+Here, the main procedure MEMOIZED-CUT-ROD initializes a new auxiliary array *r*[0..*n*] with the value -∞, a convenient choice with which to denote “unknown.” (Known revenue values are always nonnegative.) It then calls its helper routine, MEMOIZED-CUT-ROD-AUX.
 
+The procedure MEMOIZED-CUT-ROD-AUX is just the memoized version of our previous procedure, CUT-ROD. It first checks in line 1 to see whether the desired value is already known and, if it is, then line 2 returns it. Otherwise, lines 3–7
+compute the desired value q in the usual manner, line 8 saves it in *r*[*n*], and line 9 returns it.
+
+### Bottom-Up
+
+The bottom-up version is even simpler:
+
+```python
+BOTTOM-UP-CUT-ROD(p, n)
+1 let r[0..n] be a new array
+2 r[0] = 0
+3 for j = 1 to n
+4     q = -∞
+5     for i = 1 to j
+6         q = max(q, p[i] + r[j - i])
+7     r[j] = q
+8 return r[n]
+```
 
 ### Fibonacci and shortest paths
 
