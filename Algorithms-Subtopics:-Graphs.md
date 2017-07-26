@@ -18,6 +18,10 @@ Although the adjacency-list representation is asymptotically at least as space e
 
 ### Breadth-first search (BFS)
 
+This is one of the simplest algorithms for searching a graph and the archetype for many important graph algorithms. Prim’s minimum-spanning tree algorithm and Dijkstra’s single-source shortest-paths algorithm use ideas similar to those in breadth-first search.
+
+
+
 ### Depth-first search (DFS) and topological sorting
 
 ===
